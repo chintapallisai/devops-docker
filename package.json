@@ -1,0 +1,14 @@
+
+{
+  "name": "devops-end-to-end-project",
+  "version": "1.0.0",
+  "description": "End-to-end DevOps application using GitHub, Jenkins, Docker and AWS",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
