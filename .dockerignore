@@ -1,0 +1,11 @@
+node_modules/
+.git/
+terraform/
+.env
+.env.*
+*.log
+*.pem
+*.key
+README.md
+Jenkinsfile
+coverage/
